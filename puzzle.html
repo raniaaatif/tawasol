@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تواصل - بازل الصورة</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app page">
+
+    <header class="page-header game-head">
+      <a href="games.html" class="back-btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6" />
+        </svg>
+        رجوع
+      </a>
+      <h1 class="page-title">بازل الصورة</h1>
+      <p class="page-subtitle">اختار القطعة الناقصة</p>
+    </header>
+
+    <section class="pz-board" id="board" role="img" aria-label="صورة ناقصها قطعة"></section>
+
+    <div class="pz-options" id="options" role="group" aria-label="اختار القطعة"></div>
+
+    <div class="feel-actions" id="actions" role="status" hidden></div>
+
+    <section class="panel win" id="win" role="status" hidden>
+      <div class="win-star" aria-hidden="true">⭐</div>
+      <h2>أحسنت!</h2>
+      <p>كمّلت كل الصور، و+١٠ نجمة</p>
+      <button class="btn" id="again">العب تاني</button>
+    </section>
+
+  </main>
+
+  <script src="store.js"></script>
+  <script src="puzzle.js"></script>
+</body>
+</html>
