@@ -11,10 +11,10 @@ function todayKey() {
 
 const DEFAULTS = {
   name: 'حمزه',
-  stars: 120,
-  streak: 5,
-  level: 3,
-  points: 38,
+  stars: 0,
+  streak: 0,
+  level: 0,
+  points: 0,
   daily: { date: '', done: 0, rewarded: false },
 };
 
@@ -48,7 +48,7 @@ function saveData(data) {
   } catch {}
 }
 
-// بتتنادى مع كل إجابة صح: نجوم + نقاط مستوى + نشاط في تحدي اليوم
+//  مع كل إجابة صح: نجوم + نقاط مستوى + نشاط في تحدي اليوم
 function addStars(n) {
   const data = getData();
   data.stars += n;
