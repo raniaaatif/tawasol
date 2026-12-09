@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تواصل - الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+
+    <!-- الهيدر -->
+    <div class="topbar">
+      <div class="user">
+        <div class="avatar">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7c9bbf" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" />
+            <path d="M4 21c0-4 4-6 8-6s8 2 8 6" />
+          </svg>
+        </div>
+        <div class="greet">
+          <small>أهلاً</small>
+          <strong id="childName"></strong>
+        </div>
+      </div>
+      <div class="stats">
+        <span class="chip">⭐ <span id="stars"></span></span>
+        <span class="chip">🔥 <span id="streak"></span> أيام</span>
+        <button class="menu-btn" id="menuBtn" aria-label="القائمة" type="button">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <div class="menu-dropdown" id="menuDropdown">
+       <a href="daily-activity.html">نشاطي اليومي</a>
+      </div>
+      </div>
+    </div>
+
+    <!-- مساري -->
+    <section class="panel" aria-label="مساري">
+      <div class="path-head">
+        <strong>مساري</strong>
+        <span id="levelText"></span>
+      </div>
+      <div class="path" id="path"></div>
+      <div class="path-foot">
+        <span id="pointsText"></span>
+        <span id="remainingText"></span>
+      </div>
+    </section>
+
+    <!-- الأقسام -->
+    <p class="section-label">الأقسام</p>
+    <section class="panel sections" id="sections"></section>
+
+    <!-- تحدي اليوم -->
+    <section class="panel challenge">
+      <div class="challenge-text">
+        <h3>تحدي اليوم</h3>
+        <p id="challengeText">خلّص ٣ أنشطة واكسب ١٠ نقاط</p>
+        <div class="bar"><span id="challengeBar"></span></div>
+      </div>
+      <button class="btn" id="continueBtn">كمل</button>
+    </section>
+
+  </main>
+  <script src="store.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
