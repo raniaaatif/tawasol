@@ -505,7 +505,7 @@ button.pill:hover { background: #eaf0f7; }
     body {
         background: var(--bg);
     }
-
+  
     .app,
     .app.page {
         width: 100%;
