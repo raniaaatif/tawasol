@@ -371,6 +371,23 @@ button.pill:hover { background: #eaf0f7; }
 .done-card h2 { font-size: 24px; }
 .done-card p { font-size: 14px; color: var(--muted); }
 .done-actions { text-align: center; margin-top: 14px; }
+/* تصغير صور لعبة أوجد الاختلافات على اللابتوب */
+
+@media screen and (min-width: 768px) {
+
+  .scene-frame {
+    display: inline-block;
+    width: 49%;
+    vertical-align: top;
+    margin: 6px 0 12px;
+  }
+
+  .scene-frame svg {
+    width: 100%;
+    height: auto;
+  }
+
+}
 
 /* ====== لعبة رتّب النمط ====== */
 .pat-panel {
@@ -480,3 +497,53 @@ button.pill:hover { background: #eaf0f7; }
   75% { transform: translateX(8px); }
 }
 @media (prefers-reduced-motion: reduce) { .hk-card.shake { animation: none; } }
+
+/* ===== Full Screen Laptop ===== */
+
+@media screen and (min-width: 768px) {
+
+    body {
+        background: var(--bg);
+    }
+
+    .app,
+    .app.page {
+        width: 100%;
+        max-width: none;
+        min-height: 100vh;
+        margin: 0;
+        padding: 35px 4% 50px;
+    }
+
+    .topbar {
+        margin-bottom: 30px;
+    }
+
+    .panel {
+        padding: 24px;
+    }
+
+    .page-title {
+        font-size: 34px;
+    }
+
+    .mem-grid {
+        max-width: 550px;
+    }
+}
+
+/* ===== Mobile ===== */
+
+@media screen and (max-width: 767px) {
+
+    body {
+        background: #dfe5ec;
+    }
+
+    .app,
+    .app.page {
+        width: 100%;
+        max-width: 430px;
+        margin: 0 auto;
+    }
+}
